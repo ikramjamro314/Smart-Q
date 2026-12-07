@@ -1,0 +1,59 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# supabase temp files
+supabase/.temp/
+
+# documents
+/docs/
+ClinicQ_System_Specification_v5.pdf
+
+test/
+/test/
+
+# SQE Documentation deliverables
+/ClinicQ_SQE_Testing_Documentation.docx
+/ClinicQ_SQE_Testing_Documentation.pdf
+/ClinicQ_SQE_Documentation/
+
+# AI agent skills lockfile
+skills-lock.json

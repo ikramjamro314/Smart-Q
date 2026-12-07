@@ -1,0 +1,64 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/payments/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/payments/$1"
+    },
+    {
+      "source": "/payments/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/payments/$1"
+    },
+    {
+      "source": "/api/doctors/(.*)/slots",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/doctors/$1/slots"
+    },
+    {
+      "source": "/socket.io",
+      "destination": "https://smart-q-drqx-seven.vercel.app/socket.io"
+    },
+    {
+      "source": "/socket.io/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/socket.io/$1"
+    },
+    {
+      "source": "/api/admin/queue/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/admin/queue/$1"
+    },
+    {
+      "source": "/api/admin/queue",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/admin/queue"
+    },
+    {
+      "source": "/api/admin/tokens/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/admin/tokens/$1"
+    },
+    {
+      "source": "/api/admin/tokens",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/admin/tokens"
+    },
+    {
+      "source": "/api/patient/queue/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/patient/queue/$1"
+    },
+    {
+      "source": "/api/patient/queue",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/patient/queue"
+    },
+    {
+      "source": "/api/patient/tokens/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/patient/tokens/$1"
+    },
+    {
+      "source": "/api/patient/tokens",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/patient/tokens"
+    },
+    {
+      "source": "/api/queue/(.*)",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/queue/$1"
+    },
+    {
+      "source": "/api/queue",
+      "destination": "https://smart-q-drqx-seven.vercel.app/api/queue"
+    }
+  ]
+}
